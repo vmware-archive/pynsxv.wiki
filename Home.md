@@ -18,7 +18,7 @@ Currently PyNSXv functionality covers the following key areas:
 
 This module is opensource, and as such is _not supported_ by VMware, and comes with no warranties express or implied.  Please test and validate its functionality before using in a production environment.
 
-Whist every endeavour is made to test functionality it is recommended that tools and scripts created with PowerNSX be validated and tested before using in production.
+Whist every endeavour is made to test functionality it is recommended that tools and scripts created with PyNSXv be validated and tested before using in production.
 
 ## Contribution guidelines 
 
@@ -26,7 +26,7 @@ Contribution and feature requests are more than welcome, please use the followin
 
   * For bugs and [issues](https://github.com/vmware/pynsxv/issues), please use the [issues](https://github.com/vmware/pynsxv/issues) register with details of the problem.
   * For Feature Requests, please use the [issues](https://github.com/vmware/pynsxv/issues) register with details of what's required.
-  * For code contribution (bug fixes, or feature request), please fork the PowerNSX repository, create a feature branch and make your changes, and then submit a pull request.
+  * For code contribution (bug fixes, or feature request), please fork the PyNSXv repository, create a feature branch and make your changes, and then submit a pull request.
 
 
 ## How to use PyNSXv?
